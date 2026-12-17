@@ -12,7 +12,7 @@ $\color{#671110}\text{17ʸᵒ uncㅤㅤㅤㅤㅤmixed chi + malayㅤㅤㅤㅤㅤ
 
 $\color{#67362f}\text{monofannish im only interested in hoops and yoyo rn}$
 
-$\color{#671110}\text{baile funk lover im so sorry but its so addicting to listen to}$
+$\color{#671110}\text{i have weird music taste u'd actually cry listening to my playlist}$
 
 <table>
   <tr>
