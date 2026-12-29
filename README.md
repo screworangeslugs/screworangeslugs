@@ -6,7 +6,7 @@
   <tr>
     <td>$\color{#671110}\text{formerly @screworangeslugs follow main pls}$
 
-$\color{#67362f}\text{i want f!hoops' yams /nsrs}$
+$\color{#67362f}\text{i want f!hoops' yams /hsrs}$
 
 $\color{#671110}\text{17ʸᵒ uncㅤㅤㅤㅤㅤmixed chi + malayㅤㅤㅤㅤㅤnpd}$
 
