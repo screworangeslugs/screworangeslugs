@@ -21,3 +21,5 @@ $\color{#671110}\text{i have weird music taste u'd actually cry listening to my 
 </table>
   </tr>
 </table>
+
+<img width="492" height="404" alt="oh my goodness theyre so hot" src="https://github.com/user-attachments/assets/bc936648-0af7-420f-8b73-a60a20378b6d" />
