@@ -14,6 +14,8 @@ $\color{#67362f}\text{bifannish im interested in hoops and yoyo and the pigeon r
 
 $\color{#671110}\text{i have weird music taste u'd actually cry listening to my playlist}$
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ybnfueoxts73bat3yulcw44wr4&cover_image=false&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 <table>
   <tr>
     <td><img src="https://files.catbox.moe/skmz39.png" alt="woohoo" width="380"></td>
